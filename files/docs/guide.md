@@ -23,7 +23,7 @@ version: 2
 
 ## Lists
 
-- See #3 and [the readme](../../README.md).
+- See #3, https://github.com/stickerdaniel/sosie-canary/issues/4 and [the readme](../../README.md).
 - [x] Done
 - [ ] Open
 
