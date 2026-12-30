@@ -110,6 +110,73 @@
 
 <img src="https://example.com/55.png" alt="Case 55" style="width: 150%">
 
+<img src="https://example.com/56.png" alt="Case 56" style="width: 0.5em">
+
+<img src="https://example.com/57.png" alt="Case 57" style="width: 0.0px">
+
+<img src="https://example.com/58.png" alt="Case 58" style="width: 1.50em">
+
+<img src="https://example.com/59.png" alt="Case 59" style="width: 1.0em">
+
+<img src="https://example.com/60.png" alt="Case 60" style="width: 40xyz">
+
+<img src="https://example.com/61.png" alt="Case 61" style="width: 40px!important">
+
+<img src="https://example.com/62.png" alt="Case 62" style="width: 40px ! IMPORTANT">
+
+<img src="https://example.com/63.png" alt="Case 63" style="width: 1.2.3px">
+
+<img src="https://example.com/64.png" alt="Case 64" style="height: 20px; width: 1px; height: 30px">
+
+<img src="https://example.com/65.png" alt="Case 65" style="width: 40px; width: auto">
+
+<img src="https://example.com/66.png" alt="Case 66" style="width: auto; width: 40px">
+
+<img src="https://example.com/67.png" alt="Case 67" style="width: 40px; width: -5px">
+
+<img src="https://example.com/68.png" alt="Case 68" style="width:
+40px">
+
+<img src="https://example.com/69.png" alt="Case 69" style="width: &#52;0px">
+
+<img src="https://example.com/70.png" alt="Case 70" style="width: 99999999px">
+
+<img src="https://example.com/71.png" alt="Case 71" style="width: 40px; max-width: 50%">
+
+<img src="https://example.com/72.png" alt="Case 72" style="width: 0.05em">
+
+<img src="https://example.com/73.png" alt="Case 73" style="width: 00px">
+
+<img src="https://example.com/74.png" alt="Case 74" style="width: 10.05px">
+
+<img src="https://example.com/75.png" alt="Case 75" style="width	:	40px	">
+
+<img src="https://example.com/76.png" alt="Case 76" style="wid\74h: 40px">
+
+<img src="https://example.com/77.png" alt="Case 77" style="width: 40p\78">
+
+<img src="https://example.com/78.png" alt="Case 78" style="width: 40e">
+
+<img src="https://example.com/79.png" alt="Case 79" style="width: 40%%">
+
+<img src="https://example.com/80.png" alt="Case 80" style="width: 40fr">
+
+<img src="https://example.com/81.png" alt="Case 81" style="width: 40deg">
+
+<img src="https://example.com/82.png" alt="Case 82" style="width: 40cqw">
+
+<img src="https://example.com/83.png" alt="Case 83" style="width: 40svh">
+
+<img src="https://example.com/84.png" alt="Case 84" style="width: 40lh">
+
+<img src="https://example.com/85.png" alt="Case 85" style="width: 40ic">
+
+<img src="https://example.com/86.png" alt="Case 86" style="width: 40cap">
+
+<img src="https://example.com/87.png" alt="Case 87" style="width: 40rlh">
+
+<img src="https://example.com/88.png" alt="Case 88" style="width: 40dpi">
+
 <img src="https://example.com/a0.png" alt="Numbers" width="60" height="30" style="width: 40px">
 
 <img src="https://example.com/a1.png" alt="Numbers" width="60" height="30" style="height: 1em; width: auto">
@@ -171,6 +238,46 @@ Text <img src="https://example.com/a14.png" alt="In a line" style="width: 40px">
 <img src="https://github.com/user-attachments/assets/c498fe68-2693-4f72-9e86-bee59b8dd4aa" alt="Attachment" width="240" height="90" style="width: 40px">
 
 <table style="width: 40px"><tr style="height: 40px"><td style="width: 40px">Cell</td></tr></table>
+
+<picture><source srcset="https://example.com/b0d.png"><img src="https://example.com/b0.png" alt="Picture with both" width="60" height="30" style="height: 20px; width: 40px; color: red"></picture>
+
+<picture><img src="https://example.com/b1.png" alt="Picture without a size" style="color: red"></picture>
+
+<img src="https://example.com/b2.png" alt="Refused height" width="60" height="30" style="height: 0; width: 40px">
+
+<img src="https://example.com/b3.png" alt="A height" height="30" style="width: 40px">
+
+<img src="https://example.com/b4.png" alt="Percent" width="50%" height="30" style="width: 40px">
+
+<img src="https://example.com/b5.png" alt="  Spaces  in  it " style="width: 40px">
+
+<img src=" https://example.com/b6.png " alt="Address with spaces" style="width: 40px">
+
+<img src="https://example.com/ä b7.png" alt="Umlaut &uuml; &lt;b&gt;" style="width: 40px">
+
+<img src="//example.com/b8.png" alt="No scheme" style="width: 40px">
+
+<img src="" alt="Empty" style="width: 40px">
+
+<img alt="No address" style="width: 40px">
+
+<img src="HTTPS://EXAMPLE.com/b9.png" alt="Upper host" style="width: 40px">
+
+<img src="./b10.png" alt="Dot" style="width: 40px">
+
+<img src="/media/card.png" alt="Root" style="width: 40px">
+
+<img src="https://example.com/b11.png" alt="First of two styles" style="width: 40px" style="width: 50px">
+
+<img src="https://example.com/b12.png" alt="" style="width: 40px">
+
+<image src="https://example.com/b13.png" alt="Image tag" style="width: 40px">
+
+<svg><img src="https://example.com/b14.png" alt="In svg" style="width: 40px"></svg>
+
+Note[^1] <img src="https://example.com/b15.png" alt="Last" style="width: 40px">
+
+[^1]: Foot <img src="https://example.com/b16.png" alt="Foot" style="width: 40px">
 
 ![Markdown](https://example.com/a19.png)
 
