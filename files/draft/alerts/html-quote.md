@@ -1,0 +1,6 @@
+<blockquote>
+
+[!NOTE]
+text
+
+</blockquote>

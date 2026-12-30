@@ -1,0 +1,2 @@
+> [!NOTE] same line
+> more
