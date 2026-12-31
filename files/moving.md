@@ -302,6 +302,10 @@
 
 <table><tr><td><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-row" width=420></td><td><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-row-b" width=420></td></tr></table>
 
+<p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.gif" alt="S-s-em-two" style="width: 20em"><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.gif" alt="S-s-em-two-b" style="width: 20em"></p>
+
+<p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-s-em-two" style="width: 20em"><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-s-em-two-b" style="width: 20em"></p>
+
 <p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.webp" alt="webp-S-none"></p>
 
 <p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.webp" alt="webp-S-w-full" width="100%"></p>
