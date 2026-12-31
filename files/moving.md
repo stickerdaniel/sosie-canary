@@ -290,6 +290,18 @@
 
 <p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-em" width=60 hspace=10 vspace=10 border=1> text</p>
 
+<div align="center"><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.gif" alt="S-center-half" style="width: 50%"></div>
+
+<div align="right"><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.gif" alt="S-right-half" style="width: 50%"></div>
+
+<table><tr><td><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.gif" alt="S-row" width=420></td><td><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.gif" alt="S-row-b" width=420></td></tr></table>
+
+<div align="center"><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-center-half" style="width: 50%"></div>
+
+<div align="right"><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-right-half" style="width: 50%"></div>
+
+<table><tr><td><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-row" width=420></td><td><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-large.gif" alt="L-row-b" width=420></td></tr></table>
+
 <p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.webp" alt="webp-S-none"></p>
 
 <p><img src="https://raw.githubusercontent.com/stickerdaniel/sosie-canary/27e15ea63a21fb850573490692cb066295bf955b/media/moving-small.webp" alt="webp-S-w-full" width="100%"></p>
